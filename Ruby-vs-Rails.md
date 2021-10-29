@@ -1,1 +1,0 @@
-Ruby is the language, Rails is a web framework for Ruby
