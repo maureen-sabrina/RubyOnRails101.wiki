@@ -1,5 +1,7 @@
 Ruby is the language, Rails is a web framework for Ruby
 
+(Heroku is part of Ruby?)
+
 Rails uses the MVC (Model View Controller) model.
 
 <h3> Request-Response Cycle </h3> 
