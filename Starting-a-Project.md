@@ -24,3 +24,11 @@ In the terminal, write
 <h3> 'rails server' Command </h3>
 
 `rails server` starts "the Rails development server so that we [can] preview the app in the browser" (codeacademy: Ruby on Rails). 
+
+<h3> Other Commands </h3>
+
+`rails generate controller <NAME> [action action] [options]` => This creates a controller (+ optional actions)
+
+`rails s -p 4001` => this command starts a Rails server listening on port 4001. After running this, *then* you can see your app in the browser because it will start taking requests.
+
+---
