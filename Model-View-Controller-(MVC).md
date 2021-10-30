@@ -43,6 +43,7 @@ NOTICE:
 3. Because the router has an option for the request `welcome`, it follows the action after `=>` which tells Rails to send the request to the Page's controller's `home` action/function. This function is attached to a `pages` view called `home.html.erb` that contains the html that will populate the browser page. 
 
 <h1> MODEL </h1>
+
 ![image](https://user-images.githubusercontent.com/70911419/139542333-36b8d59e-8493-434a-be3b-0ba739f32ec0.png)
 
 
