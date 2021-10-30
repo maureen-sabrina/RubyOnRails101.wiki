@@ -31,4 +31,11 @@ In the terminal, write
 
 `rails s -p 4001` => this command starts a Rails server listening on port 4001. After running this, *then* you can see your app in the browser because it will start taking requests.
 
+`rails generate model <NAME>` => <br>
+The rails generate model command created a new model named Message. In doing so, Rails created two files:
+
+    a model file in app/models/message.rb. The model represents a table in the database.
+    a migration file in db/migrate/. Migrations are a way to update the database.
+
+
 ---
